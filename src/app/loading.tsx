@@ -1,0 +1,1 @@
+export default function Loading() { return <div className="space-y-6 animate-pulse"><div className="h-4 w-24 rounded bg-stone-200" /><div className="h-10 w-64 rounded bg-stone-200" /><div className="grid gap-4 sm:grid-cols-2 xl:grid-cols-4">{[1,2,3,4].map((i) => <div key={i} className="h-36 rounded-2xl bg-stone-200" />)}</div></div>; }

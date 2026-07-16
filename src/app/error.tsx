@@ -1,0 +1,2 @@
+"use client";
+export default function ErrorPage({ reset }: { reset: () => void }) { return <div className="panel grid min-h-80 place-items-center text-center"><div><h2 className="text-xl font-semibold">Algo não saiu como esperado</h2><p className="mt-2 text-sm text-muted">Tente carregar esta área novamente.</p><button className="button-primary mt-5" onClick={reset}>Tentar novamente</button></div></div>; }
